@@ -3,66 +3,73 @@
 > 🚨 **極度危險警告**：本區詞彙為日本黑幫（極道）、暴力團的暗語與威嚇用語，涉及暴力、斷指、殺人等真實犯罪情節。**僅供日劇、電影與動漫賞析之用，請絕對不要在任何場合模仿或使用。**
 
 <style>
-  /* ===== 卡片外框 ===== */
+  /* ===== 卡片外框（Bento 硬派風格 - 粗俗深紅） ===== */
   .card {
     display: flex;
     align-items: stretch;
-    gap: 15px;
-    background-color: #f9f9f9;
-    border-left: 5px solid #b00020;
-    padding: 15px;
-    margin-bottom: 25px;
-    border-radius: 8px;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
-    font-family: system-ui, -apple-system, "Segoe UI", "Noto Sans JP",
-                 "Microsoft JhengHei", "PingFang TC", sans-serif;
+    gap: 20px;
+    background-color: #fff9f9; /* 稍微帶一點極淺的紅色警告氛圍 */
+    border: 2px solid #111;
+    border-left: 8px solid #b00020; /* 粗俗語言的深紅色主題 */
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: 4px 4px 0 #111;
+    transition: transform 0.2s, box-shadow 0.2s;
+    font-family: 'Helvetica Neue', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
     line-height: 1.6;
     color: #333;
   }
 
-  /* ===== 左側文字區 ===== */
+  .card:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 8px 8px 0 #111;
+  }
+
   .card-content {
     flex: 1 1 auto;
     min-width: 0;
   }
 
-  /* 第 1 行：標題加粗 */
   .card-title {
-    font-weight: 700;
-    font-size: 1.1em;
-    margin-bottom: 4px;
+    font-weight: 900;
+    font-size: 1.3em;
+    margin-bottom: 6px;
+    color: #b00020; /* 標題也帶有一點警示紅 */
   }
 
-  /* 第 2 行：平假名，普通字體 */
   .card-hiragana {
-    font-weight: 400;
-    font-size: 12pt;
+    font-weight: 500;
+    font-size: 13pt;
     line-height: 1.5;
+    color: #444;
   }
 
-  /* 第 3 行：羅馬音，普通字體，比平假名細 2pt */
   .card-romaji {
     font-weight: 400;
     font-size: 10pt;
     line-height: 1.5;
+    color: #777;
+    margin-bottom: 8px;
   }
 
-  /* 第 4、5 行：標籤加粗、內容普通 */
   .card-line {
-    margin-top: 4px;
+    margin-top: 6px;
+    font-size: 0.95em;
   }
 
   .card-line strong {
-    font-weight: 700;
+    font-weight: 800;
+    color: #b00020; /* 標籤文字換成深紅色 */
   }
 
-  /* ===== 右側圖片框 ===== */
   .card-image {
     flex: 0 0 auto;
     width: 160px;
-    border-radius: 5px;
+    border-radius: 8px;
     overflow: hidden;
-    background-color: #eee;
+    border: 2px solid #111;
+    background-color: #f0f0f0;
   }
 
   .card-image img {
@@ -70,18 +77,18 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center;
   }
 
   /* ===== 小螢幕微調 ===== */
   @media (max-width: 480px) {
-    .card {
-      gap: 10px;
-      padding: 12px;
+    .card { 
+      gap: 15px; 
+      padding: 15px; 
+      flex-direction: column-reverse; 
     }
-
-    .card-image {
-      width: 100px;
+    .card-image { 
+      width: 100%; 
+      height: 200px; 
     }
   }
 </style>
