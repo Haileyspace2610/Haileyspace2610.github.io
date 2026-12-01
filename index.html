@@ -3,25 +3,327 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>日文學習筆記站</title>
+  <title>日文漫才生存指南 | Japanese Slang & Daily</title>
   <style>
-    body { font-family: sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; line-height: 1.6; }
-    h1 { text-align: center; color: #333; }
-    .menu { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-top: 40px; }
-    .card { display: block; padding: 20px; background: #f8f9fa; border: 1px solid #ddd; border-radius: 8px; text-align: center; text-decoration: none; color: #333; font-size: 1.2em; transition: 0.3s; }
-    .card:hover { background: #e9ecef; transform: translateY(-3px); box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+    /* 🌟 基礎設定與背景 */
+    :root {
+      --bg-color: #f4f4f0;
+      --text-main: #1a1a1a;
+      --text-sub: #666;
+    }
+    
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Helvetica Neue', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      /* 背景加上微弱的網格，增加日系雜誌感 */
+      background-image: 
+        linear-gradient(#e5e5e5 1px, transparent 1px),
+        linear-gradient(90deg, #e5e5e5 1px, transparent 1px);
+      background-size: 40px 40px;
+      padding: 40px 20px;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* 🌟 背景滿版浮水印平假名 */
+    .kana-bg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .kana {
+      position: absolute;
+      font-weight: 900;
+      color: rgba(0, 0, 0, 0.035); /* 極淺的顏色 */
+      user-select: none;
+    }
+
+    /* 散落不同大小與位置的平假名 */
+    .kana:nth-child(1) { font-size: 15rem; top: -5%; left: -5%; transform: rotate(-15deg); }
+    .kana:nth-child(2) { font-size: 10rem; top: 20%; right: 5%; transform: rotate(10deg); }
+    .kana:nth-child(3) { font-size: 20rem; bottom: -10%; left: 30%; transform: rotate(-5deg); }
+    .kana:nth-child(4) { font-size: 8rem; top: 50%; left: 10%; transform: rotate(25deg); }
+    .kana:nth-child(5) { font-size: 12rem; top: 80%; right: 15%; transform: rotate(-20deg); }
+    .kana:nth-child(6) { font-size: 6rem; top: 10%; left: 40%; transform: rotate(45deg); }
+    .kana:nth-child(7) { font-size: 18rem; bottom: 20%; right: -5%; transform: rotate(15deg); }
+
+    /* 🌟 容器 */
+    .container {
+      max-width: 1000px;
+      width: 100%;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* 🌟 標題區 (漫才風格) */
+    header {
+      text-align: center;
+      margin-bottom: 70px;
+      position: relative;
+    }
+
+    h1 {
+      font-size: 3.5rem;
+      font-weight: 900;
+      letter-spacing: 2px;
+      margin-bottom: 20px;
+      color: #111;
+      display: inline-block;
+      position: relative;
+      /* 漫才標題的傾斜感 */
+      transform: rotate(-2deg);
+    }
+    
+    /* 螢光筆背景效果 */
+    h1::before {
+      content: '';
+      position: absolute;
+      bottom: 8px;
+      left: -10px;
+      width: 110%;
+      height: 20px;
+      background-color: #ffde59; 
+      z-index: -1;
+      transform: skewX(-15deg) rotate(2deg);
+    }
+
+    /* 加上引號與吐槽感的副標題 */
+    .subtitle {
+      font-size: 1.2rem;
+      color: #444;
+      font-weight: 600;
+      letter-spacing: 1px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .subtitle span {
+      font-size: 1.5rem;
+      color: #ff6b6b;
+    }
+
+    /* 🌟 卡片網格（Bento Box 概念） */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    /* 為了排版錯落，讓第一個卡片佔兩格 */
+    .card:nth-child(1) {
+      grid-column: span 2;
+    }
+
+    /* 🌟 卡片基礎樣式 */
+    .card {
+      background: #ffffff;
+      border: 2px solid #111;
+      border-radius: 16px;
+      padding: 25px 30px;
+      text-decoration: none;
+      color: var(--text-main);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+      transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+      box-shadow: 4px 4px 0px #111;
+    }
+
+    /* 卡片懸停效果 */
+    .card:hover {
+      transform: translate(-4px, -4px);
+      box-shadow: 8px 8px 0px #111;
+      background-color: #fafafa;
+    }
+
+    /* 標題與右側配圖的排版 */
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 15px;
+    }
+
+    .card-title {
+      font-size: 1.8rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* 右側配圖 */
+    .card-img {
+      width: 70px;
+      height: 70px;
+      object-fit: contain;
+      /* 加入一點懸停時的擺動效果 */
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover .card-img {
+      transform: scale(1.1) rotate(5deg);
+    }
+
+    .card-desc {
+      font-size: 0.95rem;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    /* 🌟 每個卡片的專屬顏色條 */
+    .card.daily::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 6px; background: #4CAF50; }
+    .card.slang::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 6px; background: #ff6b6b; }
+    .card.joke::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 6px; background: #2196F3; }
+    .card.idiom::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 6px; background: #9C27B0; }
+    .card.vulgar::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 6px; background: #b00020; }
+
+    /* 粗俗語言的特殊警告樣式 */
+    .card.vulgar {
+      background-color: #fff5f5;
+    }
+    .card.vulgar:hover {
+      background-color: #ffe5e5;
+    }
+    .card.vulgar .card-title {
+      color: #b00020;
+    }
+
+    /* 🌟 底部小提示 */
+    footer {
+      text-align: center;
+      margin-top: 60px;
+      font-size: 0.9rem;
+      color: #888;
+      letter-spacing: 1px;
+      font-weight: 500;
+    }
+
+    /* 🌟 響應式設計（手機版） */
+    @media (max-width: 768px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+      .card:nth-child(1) {
+        grid-column: span 1;
+      }
+      h1 {
+        font-size: 2.2rem;
+      }
+      .card-img {
+        width: 50px;
+        height: 50px;
+      }
+      .card-title {
+        font-size: 1.5rem;
+      }
+    }
   </style>
 </head>
 <body>
-  <h1>日文日常・特殊用語筆記</h1>
-  <p style="text-align: center; color: #666;">內容持續更新中</p>
 
-  <div class="menu">
-    <a href="./daily/" class="card">📖 日常用語</a>
-    <a href="./slang/" class="card">🔥 俚語</a>
-    <a href="./joke/" class="card">❄️ 冷笑話</a>
-    <a href="./idiom/" class="card">🍵 慣用語</a>
-    <a href="./vulgar/" class="card" style="color: #b00020;">⚠️ 粗俗語言</a>
+  <!-- 背景浮水印平假名 -->
+  <div class="kana-bg">
+    <div class="kana">あ</div>
+    <div class="kana">ツ</div>
+    <div class="kana">の</div>
+    <div class="kana">ね</div>
+    <div class="kana">マ</div>
+    <div class="kana">ジ</div>
+    <div class="kana">で</div>
   </div>
+
+  <div class="container">
+    <header>
+      <h1>日文漫才生存指南</h1>
+      <div class="subtitle">
+        <span>「喂喂！」</span> 這些日文課本根本沒教啊！ <span>「早就說了！」</span>
+      </div>
+    </header>
+
+    <div class="grid">
+      <!-- 日常用語 -->
+      <a href="./daily/" class="card daily">
+        <div>
+          <div class="card-header">
+            <div class="card-title">🍙 日常用語</div>
+            <!-- 使用微軟 3D Emoji 或免費圖庫的圖示 -->
+            <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Shinkansen.png" alt="日常用語配圖" class="card-img">
+          </div>
+          <div class="card-desc">去日本旅行生存指南。由見人講人話，到救命求救必備對答。</div>
+        </div>
+      </a>
+
+      <!-- 俚語 -->
+      <a href="./slang/" class="card slang">
+        <div>
+          <div class="card-header">
+            <div class="card-title">🔥 俚語</div>
+            <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Fire.png" alt="俚語配圖" class="card-img">
+          </div>
+          <div class="card-desc">潮語・日本仔平時講乜？情緒發洩、品評外貌與社交大亂鬥。</div>
+        </div>
+      </a>
+
+      <!-- 冷笑話 -->
+      <a href="./joke/" class="card joke">
+        <div>
+          <div class="card-header">
+            <div class="card-title">🥶 冷笑話</div>
+            <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Snowflake.png" alt="冷笑話配圖" class="card-img">
+          </div>
+          <div class="card-desc">爛Gag・聽完即刻降溫區。食字諧音、無厘頭冷笑話大全。</div>
+        </div>
+      </a>
+
+      <!-- 慣用語 -->
+      <a href="./idiom/" class="card idiom">
+        <div>
+          <div class="card-header">
+            <div class="card-title">🧠 慣用語</div>
+            <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Brain.png" alt="慣用語配圖" class="card-img">
+          </div>
+          <div class="card-desc">字面同意思完全兩回事。拆解日文慣用句與身體部位暗號。</div>
+        </div>
+      </a>
+
+      <!-- 粗俗語言 -->
+      <a href="./vulgar/" class="card vulgar">
+        <div>
+          <div class="card-header">
+            <div class="card-title">⚠️ 粗俗語言</div>
+            <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Exploding%20Head.png" alt="粗俗語言配圖" class="card-img">
+          </div>
+          <div class="card-desc">暗黑日文慎入（含敏感詞）。鬧人、陰陽怪氣、黑道拋浪頭專用。</div>
+        </div>
+      </a>
+    </div>
+
+    <footer>
+      © 2024 日文筆記站 | 內容持續更新中
+    </footer>
+  </div>
+
 </body>
 </html>
