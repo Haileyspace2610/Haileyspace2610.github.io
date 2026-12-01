@@ -1,32 +1,51 @@
 <!DOCTYPE html>
-<html lang="zh-HK">
+<html lang="zh-Hant">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>日常用語 - 日文生存指南</title>
+  <title>冷笑話 | 日文漫才生存指南</title>
   <style>
-    body { font-family: -apple-system, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; line-height: 1.6; }
-    .back { display: inline-block; margin-bottom: 20px; color: #0366d6; text-decoration: none; font-weight: bold; }
-    .back:hover { text-decoration: underline; }
-    h1 { font-size: 1.8em; border-bottom: 2px solid #eee; padding-bottom: 10px; }
-    ul { list-style: none; padding: 0; }
-    li { margin-bottom: 15px; }
-    a.item { display: block; padding: 15px 20px; background: #f6f8fa; border-radius: 8px; color: #333; text-decoration: none; border-left: 4px solid #0366d6; transition: 0.2s; }
-    a.item:hover { background: #e1e4e8; }
+    :root { --bg-color: #f4f4f0; --theme-color: #2196F3; --text-main: #1a1a1a; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Helvetica Neue', 'PingFang TC', 'Microsoft JhengHei', sans-serif; background-color: var(--bg-color); color: var(--text-main); min-height: 100vh; padding: 40px 20px; background-image: linear-gradient(#e5e5e5 1px, transparent 1px), linear-gradient(90deg, #e5e5e5 1px, transparent 1px); background-size: 40px 40px; position: relative; overflow-x: hidden; }
+    .kana-bg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; overflow: hidden; }
+    .kana { position: absolute; font-weight: 900; color: rgba(0, 0, 0, 0.03); user-select: none; }
+    .kana:nth-child(1) { font-size: 15rem; top: 10%; left: -5%; transform: rotate(-15deg); }
+    .kana:nth-child(2) { font-size: 20rem; bottom: -10%; right: 5%; transform: rotate(10deg); }
+    .kana:nth-child(3) { font-size: 8rem; top: 50%; left: 40%; transform: rotate(25deg); }
+    .container { max-width: 900px; margin: 0 auto; position: relative; z-index: 1; }
+    
+    .back-btn { display: inline-block; margin-bottom: 30px; padding: 10px 20px; background: #fff; border: 2px solid #111; border-radius: 8px; font-weight: bold; text-decoration: none; color: #111; box-shadow: 3px 3px 0 #111; transition: 0.2s; }
+    .back-btn:hover { transform: translate(-2px, -2px); box-shadow: 5px 5px 0 #111; background: #fafafa; }
+    
+    header { text-align: center; margin-bottom: 50px; }
+    h1 { font-size: 3rem; font-weight: 900; letter-spacing: 2px; margin-bottom: 15px; display: inline-block; position: relative; transform: rotate(-1.5deg); }
+    h1::before { content: ''; position: absolute; bottom: 5px; left: -10px; width: 110%; height: 15px; background-color: var(--theme-color); opacity: 0.3; z-index: -1; transform: skewX(-15deg) rotate(1.5deg); }
+    .subtitle { font-size: 1.1rem; color: #444; font-weight: 600; }
+
+    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .card { background: #fff; border: 2px solid #111; border-radius: 16px; padding: 25px; text-decoration: none; color: var(--text-main); display: flex; align-items: center; justify-content: space-between; box-shadow: 4px 4px 0 #111; transition: 0.3s; }
+    .card:hover { transform: translate(-4px, -4px); box-shadow: 8px 8px 0 var(--theme-color); }
+    .card-title { font-size: 1.3rem; font-weight: 800; }
+    .card-img { width: 50px; height: 50px; object-fit: contain; }
+    @media (max-width: 768px) { .grid { grid-template-columns: 1fr; } h1 { font-size: 2rem; } }
   </style>
 </head>
 <body>
-  <a href="../" class="back">⬅ 返回總目錄</a>
-  
-  <h1>🥶 爛Gag・聽完即刻降溫區</h1>
-  <p>點擊下方主題開始學習：</p>
-
-  <ul>
-    <li><a href="./01-food.html" class="item">1. 食嘢飲嘢諧音・食字食到盡 🍣</a></li>
-    <li><a href="./02-animals.html" class="item">2. 動物同大自然・無厘頭諧音 🐧</a></li>
-    <li><a href="./03-body-actions.html" class="item">3. 身體動作與日常・尷尬情境題 🤦‍♂️</a></li>
-    <li><a href="./04-objects-numbers.html" class="item">4. 雜物、數字同交通工具大暴走 🚃</a></li>
-    <li><a href="./05-seasons.html" class="item">5. 數字、季節同冷場救命草 ❄️</a></li>
-  </ul>
+  <div class="kana-bg"><div class="kana">さ</div><div class="kana">む</div><div class="kana">い</div></div>
+  <div class="container">
+    <a href="../" class="back-btn">⬅ 返回總目錄</a>
+    <header>
+      <h1>🥶 冷笑話</h1>
+      <div class="subtitle">「喂喂！」聽完真係會凍過北極！ 「笑點到底喺邊啊？」</div>
+    </header>
+    <div class="grid">
+      <a href="./01-food.html" class="card"><div class="card-title">1. 食嘢飲嘢・食字食到盡</div><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Food/Sushi.png" class="card-img"></a>
+      <a href="./02-animals.html" class="card"><div class="card-title">2. 動物同大自然・無厘頭</div><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Penguin.png" class="card-img"></a>
+      <a href="./03-body-actions.html" class="card"><div class="card-title">3. 身體動作・尷尬情境題</div><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Facepalm.png" class="card-img"></a>
+      <a href="./04-objects-numbers.html" class="card"><div class="card-title">4. 雜物數字・交通工具大暴走</div><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High-Speed%20Train.png" class="card-img"></a>
+      <a href="./05-seasons.html" class="card"><div class="card-title">5. 季節數字・冷場救命草</div><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Snowflake.png" class="card-img"></a>
+    </div>
+  </div>
 </body>
 </html>
