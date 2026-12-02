@@ -1,3 +1,8 @@
+---
+layout: none
+---
+<a href="../" class="back-btn">⬅ 返回上頁</a>
+
 # 3. 極度嫌棄、厭惡同負評專區 🤮
 
 > ⚠️ **注意**：本區詞彙具強烈歧視性與攻擊性，包含針對外貌、年齡與人格的貶低。僅供理解語意，請勿隨意對他人使用。
@@ -91,6 +96,27 @@
       height: 200px; 
     }
   }
+    /* ===== 返回按鈕樣式 ===== */
+  .back-btn {
+    display: inline-block;
+    margin-bottom: 30px;
+    padding: 10px 20px;
+    background-color: #fff;
+    border: 2px solid #111;
+    border-radius: 8px;
+    font-weight: 900;
+    color: #111;
+    text-decoration: none;
+    box-shadow: 4px 4px 0 #111;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .back-btn:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 8px 8px 0 #111;
+    background-color: #f0f0f0;
+  }
+
 </style>
 
 <div class="card">
