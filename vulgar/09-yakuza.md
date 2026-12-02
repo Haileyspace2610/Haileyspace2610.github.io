@@ -1,3 +1,8 @@
+---
+layout: none
+---
+<a href="../" class="back-btn">⬅ 返回上頁</a>
+
 # 9. 日本黑道（極道）・大佬拋浪頭專用 🕶️
 
 > 🚨 **極度危險警告**：本區詞彙為日本黑幫（極道）、暴力團的暗語與威嚇用語，涉及暴力、斷指、殺人等真實犯罪情節。**僅供日劇、電影與動漫賞析之用，請絕對不要在任何場合模仿或使用。**
@@ -91,6 +96,27 @@
       height: 200px; 
     }
   }
+    /* ===== 返回按鈕樣式 ===== */
+  .back-btn {
+    display: inline-block;
+    margin-bottom: 30px;
+    padding: 10px 20px;
+    background-color: #fff;
+    border: 2px solid #111;
+    border-radius: 8px;
+    font-weight: 900;
+    color: #111;
+    text-decoration: none;
+    box-shadow: 4px 4px 0 #111;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .back-btn:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 8px 8px 0 #111;
+    background-color: #f0f0f0;
+  }
+
 </style>
 
 <div class="card">
