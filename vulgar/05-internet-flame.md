@@ -1,7 +1,7 @@
 ---
 layout: none
 ---
-<a href="../" class="back-btn">⬅ 返回上頁</a>
+<a href="../" class="back-btn">⬅ トップページ戻る</a>
 
 # 5. 日本討論區・鍵盤戰士開火實錄 ⌨️
 
