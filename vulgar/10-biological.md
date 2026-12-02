@@ -1,3 +1,8 @@
+---
+layout: none
+---
+<a href="../" class="back-btn">⬅ トップページ戻る</a>
+
 # 10. 身體部位、生理機能・重口味粗口 🔞
 
 > 🚨 **極度重口味警告**：本區詞彙包含大量性暗示、排泄物、生理機能及極端性別歧視與人身攻擊的髒話。**僅供日文學習、理解影劇動漫黑話之用，請絕對不要在現實生活中對他人使用，否則極易構成性騷擾或嚴重衝突。**
@@ -91,6 +96,27 @@
       height: 200px; 
     }
   }
+    /* ===== 返回按鈕樣式 ===== */
+  .back-btn {
+    display: inline-block;
+    margin-bottom: 30px;
+    padding: 10px 20px;
+    background-color: #fff;
+    border: 2px solid #111;
+    border-radius: 8px;
+    font-weight: 900;
+    color: #111;
+    text-decoration: none;
+    box-shadow: 4px 4px 0 #111;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .back-btn:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 8px 8px 0 #111;
+    background-color: #f0f0f0;
+  }
+
 </style>
 
 <div class="card">
