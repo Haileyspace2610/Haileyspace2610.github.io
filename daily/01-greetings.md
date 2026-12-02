@@ -7,6 +7,13 @@ layout: none
 # 1. 基本禮貌・見人講人話 🙇‍♂️
 
 <style>
+  /* 給網頁整體加上邊距 */
+  body {
+    margin: 0;
+    padding: 40px 20px;
+    background-color: #f4f4f0;
+  }
+  
   /* ===== 卡片外框（Bento 硬派風格） ===== */
   .card {
     display: flex;
