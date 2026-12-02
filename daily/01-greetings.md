@@ -2,7 +2,7 @@
 layout: none
 ---
 
-<a href="../" class="back-btn">⬅ トップページ戻る</a>
+<a href="../" class="back-btn">⬅ **トップページ戻る**</a>
 
 # 1. 基本禮貌・見人講人話 🙇‍♂️
 
@@ -116,12 +116,6 @@ layout: none
     background-color: #f0f0f0;
   }
 
-  /* 暴力隱藏最頂部的預設元素 */
-  body > header,
-  body > h1:first-of-type,
-  body > a:first-of-type {
-    display: none !important;
-  }
 </style>
 
 <div class="card">
