@@ -2,7 +2,7 @@
 layout: none
 ---
 
-<a href="../" class="back-btn">⬅ 返回上頁</a>
+<a href="../" class="back-btn">⬅ トップページ戻る</a>
 
 # 5. 網民最愛・縮寫同潮語速成 📱
 
