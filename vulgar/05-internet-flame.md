@@ -1,3 +1,8 @@
+---
+layout: none
+---
+<a href="../" class="back-btn">⬅ 返回上頁</a>
+
 # 5. 日本討論區・鍵盤戰士開火實錄 ⌨️
 
 > ⚠️ **網路安全警告**：本區詞彙為日本網路論壇（如 5ch、Twitter）常見的攻擊、歧視與引戰用語。**請勿在現實或網路上對真實人物使用，以免構成網路霸凌或誹謗**。
@@ -91,6 +96,27 @@
       height: 200px; 
     }
   }
+    /* ===== 返回按鈕樣式 ===== */
+  .back-btn {
+    display: inline-block;
+    margin-bottom: 30px;
+    padding: 10px 20px;
+    background-color: #fff;
+    border: 2px solid #111;
+    border-radius: 8px;
+    font-weight: 900;
+    color: #111;
+    text-decoration: none;
+    box-shadow: 4px 4px 0 #111;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .back-btn:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 8px 8px 0 #111;
+    background-color: #f0f0f0;
+  }
+
 </style>
 
 <div class="card">
