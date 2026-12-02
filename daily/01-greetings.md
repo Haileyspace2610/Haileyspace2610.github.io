@@ -105,11 +105,10 @@
     background-color: #f0f0f0;
   }
 
-    /* ===== 隱藏 GitHub 預設的頂部標題 ===== */
-  header, 
-  .site-header, 
-  .page-header,
-  .site-name {
+  /* 暴力隱藏最頂部的預設元素 */
+  body > header,
+  body > h1:first-of-type,
+  body > a:first-of-type {
     display: none !important;
   }
 </style>
