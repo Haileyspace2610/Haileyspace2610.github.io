@@ -104,6 +104,14 @@
     box-shadow: 8px 8px 0 #111;
     background-color: #f0f0f0;
   }
+
+    /* ===== 隱藏 GitHub 預設的頂部標題 ===== */
+  header, 
+  .site-header, 
+  .page-header,
+  .site-name {
+    display: none !important;
+  }
 </style>
 
 <div class="card">
