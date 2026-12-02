@@ -1,7 +1,7 @@
 ---
 layout: none
 ---
-<a href="../" class="back-btn">⬅ 返回上頁</a>
+<a href="../" class="back-btn">⬅ トップページ戻る</a>
 
 # 1. 鬧人蠢鈍、廢柴同睇唔起人 💩
 
