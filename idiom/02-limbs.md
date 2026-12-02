@@ -2,7 +2,7 @@
 layout: none
 ---
 
-<a href="../" class="back-btn">⬅ 返回上頁</a>
+<a href="../" class="back-btn">⬅ トップページ戻る</a>
 
 # 2. 手腳並用・身體部位慣用語 🦵
 
