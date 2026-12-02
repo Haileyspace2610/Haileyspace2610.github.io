@@ -2,7 +2,7 @@
 layout: none
 ---
 
-<a href="../" class="back-btn">⬅ 返回上頁</a>
+<a href="../" class="back-btn">⬅ トップページ戻る</a>
 
 # 4. 結果論同職場・醒目仔必學 📈
 
