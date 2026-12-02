@@ -1,8 +1,19 @@
+---
+layout: none
+---
+
 <a href="../" class="back-btn">⬅ 返回上頁</a>
 
 # 5. 搭車、問路同搵地方瞓 🗺️
 
 <style>
+   /* 給網頁整體加上邊距 */
+  body {
+    margin: 0;
+    padding: 40px 20px;
+    background-color: #f4f4f0;
+  }
+
   /* ===== 卡片外框（Bento 硬派風格） ===== */
   .card {
     display: flex;
