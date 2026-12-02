@@ -2,7 +2,7 @@
 layout: none
 ---
 
-<a href="../" class="back-btn">⬅ 返回上頁</a>
+<a href="../" class="back-btn">⬅ トップページ戻る</a>
 
 # 3. 社交、拍拖同人際關係大亂鬥 💘
 
