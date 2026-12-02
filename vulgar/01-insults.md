@@ -1,3 +1,8 @@
+---
+layout: none
+---
+<a href="../" class="back-btn">⬅ 返回上頁</a>
+
 # 1. 鬧人蠢鈍、廢柴同睇唔起人 💩
 
 > ⚠️ **注意**：以下詞彙具高度攻擊性，請斟酌使用場合與對象，避免引發衝突。
@@ -91,6 +96,27 @@
       height: 200px; 
     }
   }
+    /* ===== 返回按鈕樣式 ===== */
+  .back-btn {
+    display: inline-block;
+    margin-bottom: 30px;
+    padding: 10px 20px;
+    background-color: #fff;
+    border: 2px solid #111;
+    border-radius: 8px;
+    font-weight: 900;
+    color: #111;
+    text-decoration: none;
+    box-shadow: 4px 4px 0 #111;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .back-btn:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 8px 8px 0 #111;
+    background-color: #f0f0f0;
+  }
+
 </style>
 
 <div class="card">
