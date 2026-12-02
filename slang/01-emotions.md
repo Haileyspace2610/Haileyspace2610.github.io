@@ -2,7 +2,7 @@
 layout: none
 ---
 
-<a href="../" class="back-btn">⬅ 返回上頁</a>
+<a href="../" class="back-btn">⬅ トップページ戻る</a>
 
 # 1. 心情大起大落・喜怒哀樂發洩區 😱
 
