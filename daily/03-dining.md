@@ -1,8 +1,20 @@
+---
+layout: none
+---
+
 <a href="../" class="back-btn">⬅ 返回上頁</a>
 
 # 3. 搵食大過天・餐廳點餐必備 🍜
 
 <style>
+   /* 給網頁整體加上邊距 */
+  body {
+    margin: 0;
+    padding: 40px 20px;
+    background-color: #f4f4f0;
+  }
+<img width="468" height="112" alt="image" src="https://github.com/user-attachments/assets/8810393a-11fa-450e-ae4b-08f341a99674" />
+
   /* ===== 卡片外框（Bento 硬派風格） ===== */
   .card {
     display: flex;
