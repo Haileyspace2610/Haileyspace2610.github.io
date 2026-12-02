@@ -1,8 +1,20 @@
+---
+layout: none
+---
+
 <a href="../" class="back-btn">⬅ 返回上頁</a>
 
 # 4. 瘋狂Shopping・買買買專用 🛍️
 
 <style>
+   /* 給網頁整體加上邊距 */
+  body {
+    margin: 0;
+    padding: 40px 20px;
+    background-color: #f4f4f0;
+  }
+<img width="468" height="112" alt="image" src="https://github.com/user-attachments/assets/f4a628c7-e47b-4970-882b-9a2590038fd9" />
+
   /* ===== 卡片外框（Bento 硬派風格） ===== */
   .card {
     display: flex;
