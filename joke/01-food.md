@@ -1,7 +1,7 @@
 ---
 layout: none
 ---
-<a href="../" class="back-btn">⬅ 返回上頁</a>
+<a href="../" class="back-btn">⬅ トップページ戻る</a>
 
 # 1. 食嘢飲嘢諧音・食字食到盡 🍣
 
