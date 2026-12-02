@@ -1,3 +1,8 @@
+---
+layout: none
+---
+<a href="../" class="back-btn">⬅ 返回上頁</a>
+
 # 7. 職場與社交・「陰陽怪氣」單打神器 🍵
 
 > 💡 **文化說明**：在日本職場與京都文化中，直接罵髒話會顯得自己沒水準，因此發展出表面客氣、實則字字帶刺的「嫌味（いやみ／暗諷）」。以下詞彙表面上看似禮貌或中性，實際在特定語境下極具殺傷力。
@@ -91,7 +96,29 @@
       height: 200px; 
     }
   }
+    /* ===== 返回按鈕樣式 ===== */
+  .back-btn {
+    display: inline-block;
+    margin-bottom: 30px;
+    padding: 10px 20px;
+    background-color: #fff;
+    border: 2px solid #111;
+    border-radius: 8px;
+    font-weight: 900;
+    color: #111;
+    text-decoration: none;
+    box-shadow: 4px 4px 0 #111;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .back-btn:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 8px 8px 0 #111;
+    background-color: #f0f0f0;
+  }
+
 </style>
+
 <div class="card">
   <div class="card-content">
     <div class="card-title">🍵 166. いいご身分ですね</div>
