@@ -1,7 +1,7 @@
 ---
 layout: none
 ---
-<a href="../" class="back-btn">⬅ 返回上頁</a>
+<a href="../" class="back-btn">⬅ トップページ戻る</a>
 
 # 4. 返工、讀書同日常摺埋生活 💼
 
