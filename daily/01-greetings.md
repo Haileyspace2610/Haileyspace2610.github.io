@@ -1,5 +1,7 @@
 <a href="../" class="back-btn">⬅ 返回上頁</a>
-
+---
+layout: none
+---
 # 1. 基本禮貌・見人講人話 🙇‍♂️
 
 <style>
