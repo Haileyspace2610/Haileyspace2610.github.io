@@ -13,7 +13,6 @@ layout: none
     padding: 40px 20px;
     background-color: #f4f4f0;
   }
-<img width="468" height="112" alt="image" src="https://github.com/user-attachments/assets/f4a628c7-e47b-4970-882b-9a2590038fd9" />
 
   /* ===== 卡片外框（Bento 硬派風格） ===== */
   .card {
