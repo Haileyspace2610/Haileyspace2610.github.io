@@ -1,3 +1,9 @@
+---
+layout: none
+---
+
+<a href="../" class="back-btn">⬅ 返回上頁</a>
+
 # 6. 關西腔狠話・惡霸級粗口 🐆
 
 > 🚨 **嚴重警告**：本區為關西地區特有的強烈威脅與辱罵用語，充滿濃厚的黑道與不良少年色彩。僅供日文學習與動漫影劇賞析，**請絕對不要在現實生活中使用，極易引發肢體衝突**。
@@ -91,6 +97,27 @@
       height: 200px; 
     }
   }
+    /* ===== 返回按鈕樣式 ===== */
+  .back-btn {
+    display: inline-block;
+    margin-bottom: 30px;
+    padding: 10px 20px;
+    background-color: #fff;
+    border: 2px solid #111;
+    border-radius: 8px;
+    font-weight: 900;
+    color: #111;
+    text-decoration: none;
+    box-shadow: 4px 4px 0 #111;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .back-btn:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 8px 8px 0 #111;
+    background-color: #f0f0f0;
+  }
+
 </style>
 
 <div class="card">
