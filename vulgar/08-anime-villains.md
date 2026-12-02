@@ -1,3 +1,9 @@
+---
+layout: none
+---
+
+<a href="../" class="back-btn">⬅ 返回上頁</a>
+
 # 8. 動漫反派與不良少年・中二病兇狠語錄 ⛓️
 
 > 🚨 **警告**：本區詞彙多為動漫、戲劇中反派角色或不良少年的專用台詞（中二病滿點）。現實生活中請勿模仿，否則容易引發嚴重衝突。
@@ -91,6 +97,27 @@
       height: 200px; 
     }
   }
+    /* ===== 返回按鈕樣式 ===== */
+  .back-btn {
+    display: inline-block;
+    margin-bottom: 30px;
+    padding: 10px 20px;
+    background-color: #fff;
+    border: 2px solid #111;
+    border-radius: 8px;
+    font-weight: 900;
+    color: #111;
+    text-decoration: none;
+    box-shadow: 4px 4px 0 #111;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .back-btn:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 8px 8px 0 #111;
+    background-color: #f0f0f0;
+  }
+
 </style>
 
 <div class="card">
