@@ -1,3 +1,9 @@
+---
+layout: none
+---
+
+<a href="../" class="back-btn">⬅ 返回上頁</a>
+
 # 4. 粗俗感嘆、挑機同爛仔口吻 🖕
 
 > 🚨 **嚴重警告**：本區詞彙具強烈挑釁與攻擊性，多為動漫、不良少年或極度憤怒時使用的粗話。**請勿在現實生活對他人使用，以免引發肢體衝突**。
@@ -91,6 +97,27 @@
       height: 200px; 
     }
   }
+    /* ===== 返回按鈕樣式 ===== */
+  .back-btn {
+    display: inline-block;
+    margin-bottom: 30px;
+    padding: 10px 20px;
+    background-color: #fff;
+    border: 2px solid #111;
+    border-radius: 8px;
+    font-weight: 900;
+    color: #111;
+    text-decoration: none;
+    box-shadow: 4px 4px 0 #111;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .back-btn:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 8px 8px 0 #111;
+    background-color: #f0f0f0;
+  }
+
 </style>
 
 <div class="card">
