@@ -26,9 +26,65 @@
     box-shadow: 8px 8px 0 #111;
   }
 
-  /* ... 中間的卡片樣式省略，保留你原本的 ... */
+  .card-content {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
 
-  /* ===== 返回按鈕樣式 ===== */
+  .card-title {
+    font-weight: 900;
+    font-size: 1.3em;
+    margin-bottom: 6px;
+    color: #111;
+  }
+
+  .card-hiragana {
+    font-weight: 500;
+    font-size: 13pt;
+    line-height: 1.5;
+    color: #444;
+  }
+
+  .card-romaji {
+    font-weight: 400;
+    font-size: 10pt;
+    line-height: 1.5;
+    color: #777;
+    margin-bottom: 8px;
+  }
+
+  .card-line {
+    margin-top: 6px;
+    font-size: 0.95em;
+  }
+
+  .card-line strong {
+    font-weight: 800;
+    color: #4CAF50;
+  }
+
+  .card-image {
+    flex: 0 0 auto;
+    width: 160px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 2px solid #111;
+    background-color: #f0f0f0;
+  }
+
+  .card-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  @media (max-width: 480px) {
+    .card { gap: 15px; padding: 15px; flex-direction: column-reverse; }
+    .card-image { width: 100%; height: 200px; }
+  }
+
+    /* ===== 返回按鈕樣式 ===== */
   .back-btn {
     display: inline-block;
     margin-bottom: 30px;
