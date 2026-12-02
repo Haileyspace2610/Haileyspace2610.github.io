@@ -1,7 +1,7 @@
 ---
 layout: none
 ---
-<a href="../" class="back-btn">⬅ 返回上頁</a>
+<a href="../" class="back-btn">⬅ トップページ戻る</a>
 
 # 1. 由頭到面・五官相關慣用語 👁️
 
